@@ -30,7 +30,13 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "用于从相册选择截图，投喂到「认识世界」观察窗。"
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
